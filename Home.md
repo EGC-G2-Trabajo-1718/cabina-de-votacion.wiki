@@ -1,7 +1,13 @@
 # Cabina de votación 
 
 ## Tecnologías usadas
-Se ha decidido usar Javascript con las librerías node.js, restify (para el desarrollo de la API REST), rest (para el uso de las API REST).
+Subsistema: Cabina de votación
+Lenguaje/Herramienta: Javascript con Node.js
+Sistema de gestión de bibliotecas: npm
+Bibliotecas:
+   restify: por definir
+   rest: por definir
+Necesita Base de datos: No
 
 ## Puntos de acceso al exterior
 Se ofrecerán los siguientes puntos al exterior:

@@ -1,0 +1,15 @@
+## Cabina de votación 
+
+# Tecnologías usadas
+Se ha decidido usar Javascript con las librerías node.js, restify (para el desarrollo de la API REST), rest (para el uso de las API REST).
+
+# Puntos de acceso al exterior
+Se ofrecerán los siguientes puntos al exterior:
+* Acceso a encuesta: El usuario debe estar registrado. Se comprobará que el usuario no ha realizado una votación sobre esta encuesta y se mostrarán las preguntas que compone la encuesta así como las posibles respuestas de las preguntas de la encuesta.
+* Votación de encuesta: El usuario debe estar registrado. Se comprobará, al aportar el id de la encuesta a votar, si el usuario puede realizar el voto a la encuesta. En el caso de que tenga acceso, se encriptará la votación y se confirmará el envío del voto.
+
+# Puntos de acceso usados por este módulo
+Se usarán las siguentes funcionalidades de otros módulos del proyecto:
+* Autentificación: Se comprobará que el usuario está registrado y se comprobarán sus permisos y anteriores votos, para comprobar si ha votado varias veces.
+* Guardado de votos: Se debe tener acceso al guardado de votos, al necesitar persistir esta información para mostrar los resultados.
+* Obtencion de encuestas: Se necesitará obtener datos sobre la encuesta según el id aportado. Se necesitarán las preguntas, posibles respuestas, votantes posibles, nombre y descipción de la encuesta.

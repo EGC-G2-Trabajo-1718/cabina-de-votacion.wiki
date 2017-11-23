@@ -1,4 +1,5 @@
 # Cabina de votación 
+Nuestro trabajo consistirá en realizar el apartado de cabina de votación que consiste en permitir mediante el uso de un conjunto de métodos la posibilidad de que los usuarios puedan votar anónimamente teniendo en cuenta las restricciones posibles que puedan existir.
 
 ## Tecnologías usadas
 **Subsistema**: Cabina de votación <br/>

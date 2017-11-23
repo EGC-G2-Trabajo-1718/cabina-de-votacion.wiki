@@ -1,13 +1,13 @@
 # Cabina de votación 
 
 ## Tecnologías usadas
-Subsistema: Cabina de votación
-Lenguaje/Herramienta: Javascript con Node.js
-Sistema de gestión de bibliotecas: npm
-Bibliotecas:
-   restify: por definir
-   rest: por definir
-Necesita Base de datos: No
+Subsistema: Cabina de votación <br/>
+Lenguaje/Herramienta: Javascript con Node.js <br/>
+Sistema de gestión de bibliotecas: npm <br/>
+Bibliotecas: <br/>
+   restify: por definir <br/>
+   rest: por definir <br/>
+Necesita Base de datos: No <br/>
 
 ## Puntos de acceso al exterior
 Se ofrecerán los siguientes puntos al exterior:

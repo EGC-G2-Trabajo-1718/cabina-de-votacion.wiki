@@ -22,3 +22,48 @@ Se usarán las siguentes funcionalidades de otros módulos del proyecto:
 * Autentificación: Se comprobará que el usuario está registrado y se comprobarán sus permisos y anteriores votos, para comprobar si ha votado varias veces.
 * Guardado de votos: Se debe tener acceso al guardado de votos, al necesitar persistir esta información para mostrar los resultados.
 * Obtencion de encuestas: Se necesitará obtener datos sobre la encuesta según el id aportado. Se necesitarán las preguntas, posibles respuestas, votantes posibles, nombre y descipción de la encuesta.
+
+
+<hX><!-- Nombre de la encuesta --></hX>
+
+<hr/>
+
+<p><!-- Descripción de la encuesta --></p>
+
+<hr/>
+
+<p>Pregunta <!-- X --></p>
+
+<span><!-- Texto de la preguna X --></span>
+
+<% En el caso de que se trate de una lista de posibles opciones donde sólo
+se selecciona una %>
+	<select>
+		<option value="<!-- Valor de la respuesta -->"><!-- Texto de
+la respuesta -->
+	</select>
+
+<% En el caso de que se trate de una respuesta donde habrá que poner texto
+%>
+	<label...><!-- Texto de la pregunta --></label>
+	<input value="<!-- Valor de la pregunta -->" />
+
+<hr/>
+
+<button <% Botón de siguiente pregunta %>>Siguiente pregunta</button>
+
+
+<hX><!-- Nombre de la encuesta --></hX>
+
+<hr/>
+
+<p><!-- Descripción de la encuesta --></p>
+
+<hr/>
+
+<p>Gracias por responder a <!-- Nombre de la encuesta --></p>
+
+<button>Finalizar</button> <% Con este botón, se enviaría a la cabina de
+votación el voto y los credenciales del usuario que lo ha creado %>
+
+
